@@ -1,0 +1,4 @@
+,Test RMSE
+Global mean,1.0498
+Baseline (mean + user bias + item bias),0.8578
+ALS matrix factorization,0.8125
